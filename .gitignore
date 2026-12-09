@@ -1,3 +1,6 @@
 *
 !.gitignore
 !README.md
+!/media/
+!/media/aster-mark.png
+!/media/workspace.png
